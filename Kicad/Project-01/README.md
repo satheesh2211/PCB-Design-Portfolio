@@ -20,3 +20,15 @@ This project showcases my PCB design work using KiCad.
 
 ## Project Images
 Screenshots of the PCB design are included in this folder.
+---
+
+## PCB Design Images
+
+### 1. Circuit Schematic
+![Circuit Schematic](Schematic.png)
+
+### 2. PCB Layout
+![PCB Layout](PCB-Layout.png)
+
+### 3. 3D PCB Model
+![3D PCB Model](3D-View.png)
